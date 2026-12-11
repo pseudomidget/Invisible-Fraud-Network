@@ -1,0 +1,68 @@
+{
+  "rules_only (>=1 flag)": {
+    "tp": 68,
+    "fp": 161,
+    "fn": 5,
+    "precision": 0.297,
+    "recall": 0.932,
+    "f1": 0.45
+  },
+  "ml_only (top 3%)": {
+    "tp": 73,
+    "fp": 74,
+    "fn": 0,
+    "precision": 0.497,
+    "recall": 1.0,
+    "f1": 0.664
+  },
+  "network_only (flagged cluster)": {
+    "tp": 58,
+    "fp": 8,
+    "fn": 15,
+    "precision": 0.879,
+    "recall": 0.795,
+    "f1": 0.835
+  },
+  "blended (High band)": {
+    "tp": 68,
+    "fp": 6,
+    "fn": 5,
+    "precision": 0.919,
+    "recall": 0.932,
+    "f1": 0.925
+  },
+  "rings": {
+    "R1": {
+      "size": 14,
+      "caught_in_flagged_cluster": 14,
+      "main_cluster": "C04"
+    },
+    "R2": {
+      "size": 9,
+      "caught_in_flagged_cluster": 9,
+      "main_cluster": "C07"
+    },
+    "R3": {
+      "size": 11,
+      "caught_in_flagged_cluster": 11,
+      "main_cluster": "C06"
+    },
+    "R4": {
+      "size": 18,
+      "caught_in_flagged_cluster": 18,
+      "main_cluster": "C02"
+    },
+    "R5": {
+      "size": 6,
+      "caught_in_flagged_cluster": 6,
+      "main_cluster": "C08"
+    }
+  },
+  "dataset": {
+    "accounts": 4873,
+    "transactions": 60664,
+    "true_fraud": 73,
+    "clusters_found": 11,
+    "clusters_flagged": 5
+  }
+}
