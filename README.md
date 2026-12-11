@@ -6,6 +6,7 @@ Single fraudulent accounts are easy to spot. **Fraud rings are not.** Each accou
 This project builds a detection pipeline that combines **SQL behaviour rules**, an **unsupervised ML model** and **network analysis** to find both lone fraudsters and coordinated rings in ~60,000 transactions across ~4,900 accounts.
 
 ![Network map](outputs/charts/network_map.png)
+<img width="1800" height="1275" alt="network_map" src="https://github.com/user-attachments/assets/1f40035a-4c86-4a17-bde7-c9d230ee9f13" />
 
 ---
 
